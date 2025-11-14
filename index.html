@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helda Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Tambahkan smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="nav-container">
+    <div class="logo">
+      <span>HYLDA</span>
+    </div>
+    <div class="links">
+      <div class="link"><a href="#home">Home</a></div>
+      <div class="link"><a href="#about">About Me</a></div>
+      <div class="link"><a href="#pendidikan">Pendidikan</a></div>
+      <div class="link"><a href="#projects">Projects</a></div>
+      <div class="link"><a href="#skills">Skills</a></div>
+      <div class="link contact-btn"><a href="#kontak">Contact</a></div>
+    </div>
+    <i class="fa-solid fa-bars hamburg" id="hamburger-btn"></i>
+  </div>
+
+  <!-- Dropdown Mobile -->
+  <div class="dropdown" id="dropdown-menu">
+    <div class="link"><a href="#home">Home</a></div>
+    <div class="link"><a href="#about">About Me</a></div>
+    <div class="link"><a href="#pendidikan">Pendidikan</a></div>
+    <div class="link"><a href="#projects">Projects</a></div>
+    <div class="link"><a href="#skills">Skills</a></div>
+    <div class="link"><a href="#kontak">Kontak</a></div>
+    <div class="link contact-btn"><a href="#kontak">Contact</a></div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="main-container">
+      <div class="image">
+        <img src="hyl (2).jpg" alt="Profile Picture">
+      </div>
+      <div class="content">
+        <h1>Hey I'm <span>Helda</span></h1>
+        <div class="typewriter"><span>I'm a Developer</span></div>
+        <p>Saya seorang developer yang suka membangun website kreatif dan modern.</p>
+        <div class="sosial-links">
+          <a href="https://instagram.com/hylday_mnzzz" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://tiktok.com/hyldamnzzz" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://youtube.com/hildakusnadi03" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://github.com/hildakusnadi" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </div>
+
+        <div class="btn">
+          <!-- tombol download cv -->
+          <a href="https://www.canva.com/design/DAGpoP_lIok/8JM8pbKY-n4xn-OaQCb0dQ/edit?utm_content=DAGpoP_lIok&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" download class="download-btn">Download CV</a>
+          
+          <!-- tombol hire me -->
+          <a href="mailto:hildakusnadi03@gmail.com" class="hire-btn">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about">
+    <div class="section-container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-image">
+          <img src="helda.jpeg" alt="About Image">
+        </div>
+        <div class="about-text">
+          <h3>Siapa Saya?</h3>
+          <p>Halo, saya Helda. Saya seorang siswi MAKN ENDE yang giat belajar</p>
+          <p>Saya suka belajar coding walaupun sedikit pusing, oh ya kalau teman-teman mau sekolah di kejuruan ayo daftar sekarang
+             di MAKN ENDE bagi teman-teman yang mau ajah!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pendidikan -->
+  <section id="pendidikan">
+    <div class="section-container">
+      <h2 class="section-title">Pendidikan</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+          <div class="timeline-content">
+            <span class="date">2017- 2011</span>
+            <h3>SDI WOLOWARU 5</h3>
+            <h4>Sekolah Dasar</h4>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <span class="date">2022- 2024</span>
+            <h3>SMP Negeri 2 ENDE</h3>
+            <h4>Sekolah Menengah Pertama</h4>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fa-solid fa-book"></i></div>
+          <div class="timeline-content">
+            <span class="date">2024-Sekarang</span>
+            <h3>MAKN ENDE</h3>
+            <h4>Sekolah Menengah Atas</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="section-container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-container">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <img src="hil.png" alt="Project 1">
+          <div class="project-info">
+            <h3>Website Portfolio</h3>
+            <p>Website portofolio pribadi dengan HTML, CSS, dan JavaScript.</p>
+            <a href="https://github.com/hildakusnadi" target="_blank" class="project-btn">Lihat Project</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+          <img src="kalkulator.png" alt="Project 2">
+          <div class="project-info">
+            <h3>Kalkulatot</h3>
+            <p>Membuat Kalkulatot menggunakan Netbeas</p>
+            <a href="#" target="_blank" class="project-btn">Lihat Project</a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="project2.png" alt="Project 3">
+          <div class="project-info">
+            <h3>Desain Canva</h3>
+            <p>Desain poster & CV kreatif menggunakan Canva.</p>
+            <a href="https://www.canva.com" target="_blank" class="project-btn">Lihat Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-container">
+        <div class="skill-category">
+          <h3>Frontend</h3>
+          <div class="skill-item">
+            <span>HTML</span>
+            <div class="skill-bar"><div class="skill-level" style="width: 90%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>CSS</span>
+            <div class="skill-bar"><div class="skill-level" style="width: 85%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>JavaScript</span>
+            <div class="skill-bar"><div class="skill-level" style="width: 75%;"></div></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Backend</h3>
+          <div class="skill-item">
+            <span>PHP</span>
+            <div class="skill-bar"><div class="skill-level" style="width: 60%;"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>MySQL</span>
+            <div class="skill-bar"><div class="skill-level" style="width: 65%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak">
+    <div class="section-container">
+      <h2 class="section-title">Kontak</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Hubungi Saya</h3>
+          <p>Jika kamu ingin bekerja sama atau sekadar menyapa, silakan hubungi saya.</p>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>hildakusnadi03@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Telepon</h4>
+              <p>+62 82325877094</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form>
+            <div class="form-group">
+              <input type="text" placeholder="Nama" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+              <textarea rows="5" placeholder="Pesan" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>© 2025 Helda. All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script untuk menu dropdown -->
+  <!-- Central JS (moved to external file) -->
+  <script src="script.js"></script>
+</body>
+</html>
